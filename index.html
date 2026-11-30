@@ -3,8 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- BOZZA: togliere questa riga al lancio ufficiale, così Google potrà indicizzare il sito -->
-<meta name="robots" content="noindex, nofollow">
 <title>Sali e Lava APS — in costituzione</title>
 <meta name="description" content="Sali e Lava è un'associazione di promozione sociale in costituzione in Sicilia: scambio interculturale, arte e territorio, formazione e sport ecosostenibili tra Marsala e Regalbuto.">
 <link rel="canonical" href="https://salielava.com/">
@@ -106,6 +104,8 @@
   .griglia-persone { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 28px; margin-top: 40px; }
   .persona .ritratto { aspect-ratio: 1; border-radius: 50%; background: var(--fondo) center/cover no-repeat; border: 2px dashed var(--forte); margin-bottom: 14px; }
   .persona .ritratto.con-foto { border: 0; }
+  /* in attesa della foto: iniziali nel carattere del logo */
+  .persona .ritratto.iniziali { border: 2px solid var(--forte); display: flex; align-items: center; justify-content: center; font-family: 'Marcellus', serif; font-size: clamp(2.4rem, 6vw, 3.4rem); color: var(--forte); letter-spacing: .04em; }
   .persona h3 { font-family: var(--serif); font-weight: normal; font-size: 1.2rem; margin: 0; }
   .persona .ruolo { font-size: .9rem; color: var(--titolo); }
 
@@ -210,9 +210,9 @@
       <div class="persona"><div class="ritratto con-foto" style="background-image:url('persona-camilla.jpg')" role="img" aria-label="Camilla Ioli"></div><h3>Camilla Ioli</h3><div class="ruolo">Vicepresidente</div></div>
       <div class="persona"><div class="ritratto con-foto" style="background-image:url('persona-gaia.jpg')" role="img" aria-label="Gaia Guidotti"></div><h3>Gaia Guidotti</h3><div class="ruolo">Tesoriera</div></div>
       <div class="persona"><div class="ritratto con-foto" style="background-image:url('persona-emily.jpg')" role="img" aria-label="Emily Law"></div><h3>Emily Law</h3><div class="ruolo">Socia fondatrice</div></div>
-      <div class="persona"><div class="ritratto"></div><h3>Elie Laucher</h3><div class="ruolo">Socia fondatrice</div></div>
+      <div class="persona"><div class="ritratto iniziali" aria-hidden="true">EL</div><h3>Elie Laucher</h3><div class="ruolo">Socia fondatrice</div></div>
       <div class="persona"><div class="ritratto con-foto" style="background-image:url('persona-alessandro.jpg')" role="img" aria-label="Alessandro Piro"></div><h3>Alessandro Piro</h3><div class="ruolo">Socio fondatore</div></div>
-      <div class="persona"><div class="ritratto"></div><h3>Alessandra Inguaggiato</h3><div class="ruolo">Socia fondatrice</div></div>
+      <div class="persona"><div class="ritratto iniziali" aria-hidden="true">AI</div><h3>Alessandra Inguaggiato</h3><div class="ruolo">Socia fondatrice</div></div>
     </div>
   </div>
 </section>
