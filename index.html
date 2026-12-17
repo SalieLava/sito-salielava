@@ -85,6 +85,17 @@
   .asse p { margin: 0; font-size: 1rem; color: var(--testo-tenue); }
   @media (max-width: 820px) { .griglia3 { grid-template-columns: 1fr; } }
 
+  /* Progetti */
+  .griglia-progetti { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 40px; }
+  .progetto { display: block; text-decoration: none; color: var(--testo); background: #fff; border-radius: 4px; overflow: hidden; }
+  .progetto .foto { aspect-ratio: 3/2; background: var(--forte) center/cover no-repeat; }
+  .progetto .testo { padding: 24px; }
+  .progetto h3 { font-family: var(--serif); font-weight: normal; font-size: 1.5rem; margin: 0 0 8px; color: var(--titolo); }
+  .progetto p { margin: 0 0 14px; font-size: 1rem; color: var(--testo-tenue); }
+  .progetto .vai { font-weight: 600; color: var(--titolo); }
+  .progetto:hover h3 { text-decoration: underline; }
+  @media (max-width: 820px) { .griglia-progetti { grid-template-columns: 1fr; } }
+
   /* Luoghi */
   .luoghi .griglia2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
   .luogo { border-radius: 4px; overflow: hidden; background: #fff; }
@@ -129,6 +140,7 @@
     <nav>
       <a href="#chi-siamo">Chi siamo</a>
       <a href="#cosa-facciamo">Cosa facciamo</a>
+      <a href="#progetti">Progetti</a>
       <a href="#dove">Dove</a>
       <a href="#persone">Persone</a>
       <a class="cta" href="#collabora">Collabora</a>
@@ -171,6 +183,31 @@
         <h3>Movimento nel paesaggio</h3>
         <p>Sport acquatici e di vento (windsurf, kitesurf, vela, kayak), escursioni e trekking. Muoversi lentamente e con attenzione è già un modo di conoscere e rispettare un luogo.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="progetti">
+  <div class="wrap">
+    <div class="occhiello">Progetti</div>
+    <h2>Quello che stiamo facendo nascere.</h2>
+    <div class="griglia-progetti">
+      <a class="progetto" href="progetti/maglia-festa/">
+        <div class="foto" style="background-image:url('maglia-trame-2022-sala.jpg')" role="img" aria-label="Il workshop di Maglia a Trame di Quartiere, Catania"></div>
+        <div class="testo">
+          <h3>Maglia, la festa del riuso tessile</h3>
+          <p>Workshop di upcycling, swap e mercatino vintage. Dal 2022 a Catania, ora anche a Marsala.</p>
+          <span class="vai">Scopri Maglia →</span>
+        </div>
+      </a>
+      <a class="progetto" href="progetti/mending-table/">
+        <div class="foto" style="background-image:url('luogo-crisciuna.jpg')" role="img" aria-label="Un ulivo antico in Contrada Criscinà"></div>
+        <div class="testo">
+          <h3>Mending Table</h3>
+          <p>Un tavolo con vista sull'Etna dove, una domenica al mese, si impara a riparare le piccole cose di tutti i giorni.</p>
+          <span class="vai">Scopri il Mending Table →</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
