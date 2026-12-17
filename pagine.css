@@ -105,3 +105,4 @@ h3 { font-family: var(--serif); font-weight: normal; font-size: 1.35rem; margin:
 footer { padding: 36px 0; font-size: .9rem; color: var(--testo-tenue); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 .didascalia { font-size: .85rem; color: var(--testo-tenue); margin: 10px 0 0; }
+.contatto .social { margin: 28px 0 0; } .contatto .social a { color: #fff; text-decoration-color: var(--chiaro); text-underline-offset: 4px; font-weight: 600; }
